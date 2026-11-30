@@ -1,0 +1,6 @@
+tests/test_pipeline.py::test_recovers_known_effect PASSED                [ 20%]
+tests/test_pipeline.py::test_null_effect_not_detected PASSED             [ 40%]
+tests/test_pipeline.py::test_exclusions_applied PASSED                   [ 60%]
+tests/test_pipeline.py::test_output_contract PASSED                      [ 80%]
+tests/test_pipeline.py::test_deterministic PASSED                        [100%]
+============================== 5 passed in 8.46s ===============================

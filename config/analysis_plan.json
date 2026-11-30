@@ -1,0 +1,10 @@
+{
+  "dataset": "UCI Student Performance (student-mat.csv)",
+  "outcome": "G3",
+  "exposure": "studytime",
+  "covariates": ["age", "failures", "absences", "sex", "school", "higher"],
+  "primary_alpha": 0.05,
+  "bootstrap_reps": 2000,
+  "seed": 20261130,
+  "min_rows_after_exclusion": 300
+}
