@@ -1,0 +1,196 @@
+{
+  "n": 395,
+  "pass_rate": 0.6708860759493671,
+  "n_train": 316,
+  "n_test": 79,
+  "n_features_A": 30,
+  "n_features_B": 32,
+  "cv": [
+    {
+      "Scenario": "A: no grades",
+      "Model": "Majority baseline",
+      "CV accuracy": 0.6708829365079364,
+      "CV F1": 0.8030118144947981,
+      "CV AUC": 0.5,
+      "CV AUC SD": 0.0
+    },
+    {
+      "Scenario": "A: no grades",
+      "Model": "Logistic regression",
+      "CV accuracy": 0.686904761904762,
+      "CV F1": 0.7847930056365705,
+      "CV AUC": 0.6891182829721035,
+      "CV AUC SD": 0.04006428834861126
+    },
+    {
+      "Scenario": "A: no grades",
+      "Model": "Random forest",
+      "CV accuracy": 0.7025297619047619,
+      "CV F1": 0.8096515151515151,
+      "CV AUC": 0.6836829615567156,
+      "CV AUC SD": 0.06539961647929309
+    },
+    {
+      "Scenario": "A: no grades",
+      "Model": "Gradient boosting",
+      "CV accuracy": 0.7120039682539683,
+      "CV F1": 0.8078306190547337,
+      "CV AUC": 0.6950224120656013,
+      "CV AUC SD": 0.05898569633687417
+    },
+    {
+      "Scenario": "B: with G1, G2",
+      "Model": "Majority baseline",
+      "CV accuracy": 0.6708829365079364,
+      "CV F1": 0.8030118144947981,
+      "CV AUC": 0.5,
+      "CV AUC SD": 0.0
+    },
+    {
+      "Scenario": "B: with G1, G2",
+      "Model": "Logistic regression",
+      "CV accuracy": 0.911359126984127,
+      "CV F1": 0.9338973273699602,
+      "CV AUC": 0.9723050150292675,
+      "CV AUC SD": 0.017872110001401927
+    },
+    {
+      "Scenario": "B: with G1, G2",
+      "Model": "Random forest",
+      "CV accuracy": 0.9208333333333334,
+      "CV F1": 0.9407247609467515,
+      "CV AUC": 0.974626377682856,
+      "CV AUC SD": 0.014040634593185108
+    },
+    {
+      "Scenario": "B: with G1, G2",
+      "Model": "Gradient boosting",
+      "CV accuracy": 0.9398313492063493,
+      "CV F1": 0.9550493494221346,
+      "CV AUC": 0.9839018087855298,
+      "CV AUC SD": 0.014648201747672628
+    }
+  ],
+  "test": [
+    {
+      "Scenario": "A: no grades",
+      "Model": "Majority baseline",
+      "Accuracy": 0.6708860759493671,
+      "Precision": 0.6708860759493671,
+      "Recall": 1.0,
+      "F1": 0.803030303030303,
+      "AUC": 0.5
+    },
+    {
+      "Scenario": "A: no grades",
+      "Model": "Logistic regression",
+      "Accuracy": 0.6708860759493671,
+      "Precision": 0.7213114754098361,
+      "Recall": 0.8301886792452831,
+      "F1": 0.7719298245614035,
+      "AUC": 0.5914368650217707
+    },
+    {
+      "Scenario": "A: no grades",
+      "Model": "Random forest",
+      "Accuracy": 0.6835443037974683,
+      "Precision": 0.7,
+      "Recall": 0.9245283018867925,
+      "F1": 0.7967479674796748,
+      "AUC": 0.6516690856313497
+    },
+    {
+      "Scenario": "A: no grades",
+      "Model": "Gradient boosting",
+      "Accuracy": 0.6582278481012658,
+      "Precision": 0.703125,
+      "Recall": 0.8490566037735849,
+      "F1": 0.7692307692307693,
+      "AUC": 0.5711175616835995
+    },
+    {
+      "Scenario": "B: with G1, G2",
+      "Model": "Majority baseline",
+      "Accuracy": 0.6708860759493671,
+      "Precision": 0.6708860759493671,
+      "Recall": 1.0,
+      "F1": 0.803030303030303,
+      "AUC": 0.5
+    },
+    {
+      "Scenario": "B: with G1, G2",
+      "Model": "Logistic regression",
+      "Accuracy": 0.8607594936708861,
+      "Precision": 0.9565217391304348,
+      "Recall": 0.8301886792452831,
+      "F1": 0.8888888888888888,
+      "AUC": 0.944121915820029
+    },
+    {
+      "Scenario": "B: with G1, G2",
+      "Model": "Random forest",
+      "Accuracy": 0.8734177215189873,
+      "Precision": 0.9574468085106383,
+      "Recall": 0.8490566037735849,
+      "F1": 0.9,
+      "AUC": 0.9317851959361394
+    },
+    {
+      "Scenario": "B: with G1, G2",
+      "Model": "Gradient boosting",
+      "Accuracy": 0.8860759493670886,
+      "Precision": 0.9583333333333334,
+      "Recall": 0.8679245283018868,
+      "F1": 0.9108910891089109,
+      "AUC": 0.9470246734397678
+    }
+  ],
+  "best": {
+    "A: no grades": "Random forest",
+    "B: with G1, G2": "Gradient boosting"
+  },
+  "confusion": {
+    "A: no grades": [
+      [
+        5,
+        21
+      ],
+      [
+        4,
+        49
+      ]
+    ],
+    "B: with G1, G2": [
+      [
+        24,
+        2
+      ],
+      [
+        7,
+        46
+      ]
+    ]
+  },
+  "importance": {
+    "A: no grades": {
+      "failures": 0.0369,
+      "sex": 0.0342,
+      "schoolsup": 0.03,
+      "goout": 0.0238,
+      "famsup": 0.0202,
+      "paid": 0.0162,
+      "Medu": 0.0151,
+      "romantic": 0.0119
+    },
+    "B: with G1, G2": {
+      "G2": 0.3471,
+      "G1": 0.0171,
+      "absences": 0.004,
+      "age": 0.003,
+      "activities": 0.0006,
+      "Mjob": 0.0001,
+      "freetime": 0.0001,
+      "Fedu": 0.0
+    }
+  }
+}
