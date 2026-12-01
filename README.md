@@ -28,3 +28,17 @@ make test                       # data-blind synthetic check
 # download student-mat.csv from UCI into data/raw/ (see data/raw/README.md)
 make run                        # real-data analysis
 ```
+
+## Task 03
+Notebook: [`notebooks/03_statistical_hypothesis_testing.ipynb`](notebooks/03_statistical_hypothesis_testing.ipynb) (normality tests, t-test / Mann-Whitney, one-way and two-way ANOVA with Tukey HSD, plots, findings).
+
+## Task 04
+Notebook: [`notebooks/04_pca_kmeans_clustering.ipynb`](notebooks/04_pca_kmeans_clustering.ipynb) (PCA scree plot, K-Means elbow + silhouette, 2D/3D cluster plots).
+
+## Task 05
+Notebook: [`notebooks/05_time_series_forecasting.ipynb`](notebooks/05_time_series_forecasting.ipynb) (decomposition, ADF, ARIMA/SARIMA, MAPE/RMSE, 30-day forecast). Data: `data/raw/daily-demand-series.csv`; forecast table: `reports/forecast_30day.csv`.
+
+## Task 06 (Capstone)
+- Report (PDF): [`reports/Capstone_Report.pdf`](reports/Capstone_Report.pdf)
+- Workflow notebook: [`notebooks/06_capstone_modeling.ipynb`](notebooks/06_capstone_modeling.ipynb)
+- Report generator: `src/build_report.py`; results: `reports/capstone_results.json`; figures: `reports/figures/`
